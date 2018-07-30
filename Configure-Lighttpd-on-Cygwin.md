@@ -1,4 +1,4 @@
-To use Lighttpd (lighty) on Cygwin to serve web applications based on this project, we need some additional configuration file.
+To use Lighttpd (lighty) on Cygwin to serve web applications based on this project, we need some additional configuration.
 
 To run **lighty** on Cygwin, modify `lighttpd.cong` as follows:
 ```
