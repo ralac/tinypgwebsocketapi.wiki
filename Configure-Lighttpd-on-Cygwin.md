@@ -2,7 +2,6 @@ To use Lighttpd (lighty) on Cygwin to serve web applications based on this proje
 
 To run **lighty** on Cygwin, modify `lighttpd.cong` as follows:
 ```
-:::diff
 *** path-do-folder/lighttpd-1.4.49/doc/config/lighttpd.conf    2018-03-12 00:52:20.000000000 +0000
 --- /var/lib/lighttpd/lighttpd.conf     2018-07-29 09:30:06.092363800 +0100
 ***************
@@ -53,7 +52,6 @@ To run **lighty** on Cygwin, modify `lighttpd.cong` as follows:
 
 To enable **CGI**, modify `modules.conf` as follows:
 ```
-:::diff
 *** path-do-folder/lighttpd-1.4.49/doc/config/modules.conf     2018-03-12 00:52:20.000000000 +0000
 --- /var/lib/lighttpd/modules.conf      2018-07-29 09:08:42.262075900 +0100
 ***************
@@ -77,7 +75,6 @@ To enable **CGI**, modify `modules.conf` as follows:
 
 To enable **CGI** websocket upgrade and correct buffering, modify `cgi.conf` as follows:
 ```
-:::diff
 *** path-do-folder/lighttpd-1.4.49/doc/config/conf.d/cgi.conf  2018-03-12 00:52:20.000000000 +0000
 --- /var/lib/lighttpd/conf.d/cgi.conf   2018-07-29 10:56:14.585175400 +0100
 ***************
@@ -107,8 +104,8 @@ To enable **CGI** websocket upgrade and correct buffering, modify `cgi.conf` as 
   ##
   #######################################################################
 ```
-#### Running
+
+To run lighty:
 ```
-:::bash
 /usr/local/sbin/lighttpd -f /var/lib/lighttpd/lighttpd.conf
 ```
