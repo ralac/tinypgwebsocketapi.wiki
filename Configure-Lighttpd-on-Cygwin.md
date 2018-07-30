@@ -1,6 +1,6 @@
 To use Lighttpd (**lighty**) on Cygwin to serve web applications based on this project, we need some additional configuration.
 
-To run **lighty** on Cygwin, modify `lighttpd.cong` as follows:
+To run **lighty** on Cygwin modify `lighttpd.cong` as follows:
 ```
 *** path-do-folder/lighttpd-1.4.49/doc/config/lighttpd.conf    2018-03-12 00:52:20.000000000 +0000
 --- /var/lib/lighttpd/lighttpd.conf     2018-07-29 09:30:06.092363800 +0100
@@ -50,7 +50,7 @@ To run **lighty** on Cygwin, modify `lighttpd.cong` as follows:
   ## The basic network interface for all platforms at the syscalls read()
 ```
 
-To enable **CGI**, modify `modules.conf` as follows:
+To enable **CGI** modify `modules.conf` as follows:
 ```
 *** path-do-folder/lighttpd-1.4.49/doc/config/modules.conf     2018-03-12 00:52:20.000000000 +0000
 --- /var/lib/lighttpd/modules.conf      2018-07-29 09:08:42.262075900 +0100
