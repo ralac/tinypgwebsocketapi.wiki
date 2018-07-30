@@ -2,16 +2,14 @@ In order to prevent **lighty** from close **CGI** connection after websocket upg
 
 Download source code for **lighttpd-1.4.49** and extract all files in a folder of your choice.
 ```
-:::bash
 cd path-do-folder
 wget https://download.lighttpd.net/lighttpd/releases-1.4.x/lighttpd-1.4.49.tar.gz
 tar -xvzf lighttpd-1.4.49.tar.gz
 cd lighttpd-1.4.49
 ```
 
-Now, we need to patch file `src/mod_cgi.c`.
+Then, patch file `src/mod_cgi.c`:
 ```
-:::diff
 *** lighttpd-1.4.49.original/src/mod_cgi.c        2018-03-12 00:52:20.000000000 +0000
 --- lighttpd-1.4.49.new/src/mod_cgi.c        2018-07-28 18:06:40.546179700 +0100
 ***************
