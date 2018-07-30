@@ -8,7 +8,7 @@ cd tinytinyhttpd
 make
 sudo make install
 ```
-Run
+Run:
 ```
 /usr/local/sbin/tthttpd -p 8090 -d /srv/www/htdocs/ &
 ```
