@@ -1,4 +1,6 @@
 ## Welcome to the Tiny PostgresSQL Websocket API wiki!
 
-The script is beeing tested with **lighttpd-1.4.49** web server.
+This project uses patched **Lighttpd** web server and can run under Linux or Cygwin.
+
+For **Lighttpd** build dependencies see documentation (here)[http://redmine.lighttpd.net/projects/lighttpd/wiki/InstallFromSource].
 
